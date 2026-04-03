@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:SessionParameter xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="18372540-0fdf-4161-810b-c9994096d626">
+  <name>ПА_ТекущийПользователь</name>
+  <synonym>
+    <key>ru</key>
+    <value>П а текущий пользователь</value>
+  </synonym>
+  <type>
+    <types>CatalogRef.ПА_Пользователи</types>
+  </type>
+</mdclass:SessionParameter>

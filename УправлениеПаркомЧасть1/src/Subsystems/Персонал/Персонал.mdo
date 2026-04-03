@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="56123d95-e034-4739-a7a5-17c403078cbb">
+  <name>Персонал</name>
+  <synonym>
+    <key>ru</key>
+    <value>Персонал</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <picture xsi:type="core:PictureRef">
+    <picture>CommonPicture.Сервис</picture>
+  </picture>
+  <content>Catalog.ПА_Пользователи</content>
+  <content>Document.ПланированиеОтсутствия</content>
+  <content>DataProcessor.ПланиеровекниОтпусков</content>
+  <content>InformationRegister.ПлановыеОтсутствия</content>
+</mdclass:Subsystem>
